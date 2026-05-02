@@ -5,32 +5,32 @@ const projects: Project[] = [
   {
     title: "AI Chatbot",
     description:
-      "Context-aware conversational AI with multi-turn memory, custom personas and streaming responses. Built on OpenAI + LangChain.",
+      "Context-aware conversational AI with multi-turn memory and streaming responses. Built on OpenAI + LangChain.",
     tech: ["Python", "Flask", "OpenAI", "LangChain"],
-    github: "https://github.com",
-    demo: "https://github.com",
+    github: "https://github.com/razasyedmohsin612-del/DSA-CHATBOT",
+    demo: "https://github.com/razasyedmohsin612-del/DSA-CHATBOT",
     accent: "amber",
-    year: "2025",
+    year: "2026",
   },
   {
     title: "RAG PDF Analyzer",
     description:
       "Upload any PDF, chat with it. Documents are chunked, embedded and stored in a vector DB for fast semantic retrieval.",
     tech: ["Python", "LangChain", "ChromaDB", "PyPDF2"],
-    github: "https://github.com",
-    demo: "https://github.com",
+    github: "https://github.com/razasyedmohsin612-del/pdf-chatbot",
+    demo: "https://github.com/razasyedmohsin612-del/pdf-chatbot",
     accent: "electric",
-    year: "2025",
+    year: "2026",
   },
   {
-    title: "Bug Tracking System",
+    title: "Bug Tracking Database System",
     description:
       "Full-stack issue tracker with auth, assignments, priority labels and status workflows. Production-ready Flask + SQLAlchemy.",
     tech: ["Flask", "SQLite", "SQLAlchemy", "Jinja2"],
-    github: "https://github.com",
-    demo: "https://github.com",
+    github: "https://github.com/razasyedmohsin612-del/bug_tracker",
+    demo: "https://github.com/razasyedmohsin612-del/bug_tracker",
     accent: "emerald",
-    year: "2024",
+    year: "2026",
   },
 ];
 
@@ -62,7 +62,7 @@ export default function Projects() {
 
         <div className="mt-14 text-center reveal">
           <a
-            href="https://github.com"
+            href="https://github.com/razasyedmohsin612-del"
             target="_blank"
             rel="noopener noreferrer"
             className="group inline-flex items-center gap-2 text-sm font-medium text-foreground/60 hover:text-foreground transition-colors duration-300"

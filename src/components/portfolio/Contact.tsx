@@ -4,25 +4,26 @@ const links = [
   {
     icon: <Mail size={18} />,
     label: "Email",
-    value: "mohsin@example.com",
-    href: "mailto:mohsin@example.com",
+    value: "razasyedmohsin612@gmail.com",
+    href: "mailto:razasyedmohsin612@gmail.com?subject=Let's Work Together",
     tone: "bg-amber/10 hover:bg-amber text-amber hover:text-ink border-amber/20",
   },
   {
     icon: <Github size={18} />,
     label: "GitHub",
-    value: "github.com/mohsinraza",
-    href: "https://github.com",
+    value: "razasyedmohsin612",
+    href: "https://github.com/razasyedmohsin612-del",
     tone: "bg-cream/[0.06] hover:bg-cream text-cream hover:text-ink border-cream/10",
   },
   {
     icon: <Linkedin size={18} />,
     label: "LinkedIn",
-    value: "linkedin.com/in/mohsinraza",
-    href: "https://linkedin.com",
+    value: "mohsin-raza",
+    href: "https://www.linkedin.com/in/mohsin-raza-382741406",
     tone: "bg-electric/15 hover:bg-electric text-electric hover:text-ink border-electric/25",
   },
 ];
+
 
 export default function Contact() {
   return (
