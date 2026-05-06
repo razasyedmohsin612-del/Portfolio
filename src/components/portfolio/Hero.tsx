@@ -43,7 +43,7 @@ export default function Hero() {
               </span>
               <Bot size={13} className="text-amber" />
               <span className="text-[11px] font-mono font-medium text-foreground/70 tracking-wide">
-                AI DEVELOPER · BSCS · KARACHI
+                AI DEVELOPER · BSCS STUDENT
               </span>
             </div>
 
@@ -147,9 +147,13 @@ export default function Hero() {
                 <div className="flex items-center justify-center flex-1 relative z-10">
                   <div className="relative animate-float">
                     <div className="absolute inset-0 bg-gradient-amber rounded-full blur-2xl opacity-50" />
-                    <div className="relative w-32 h-32 rounded-full bg-cream/5 border border-amber/30 backdrop-blur-sm flex items-center justify-center">
-                      <span className="font-display font-bold text-5xl text-gradient-amber">MR</span>
-                    </div>
+                    <div className="relative w-32 h-32 rounded-full border border-amber/30 overflow-hidden">
+  <img
+    src="/mohsin.png"
+    alt="Mohsin Raza"
+    className="w-full h-full object-cover"
+  />
+</div>
                     <div className="absolute -top-2 -right-2 w-7 h-7 rounded-full bg-amber flex items-center justify-center animate-pulse-ring">
                       <Zap size={13} className="text-ink" strokeWidth={2.5} />
                     </div>
